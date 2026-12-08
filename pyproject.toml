@@ -1,0 +1,11 @@
+[project]
+name = "telegram-mcp"
+version = "0.1.0"
+description = "Local read-only Telegram MCP server (Telethon)"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "mcp>=1.2,<2",
+    "telethon>=1.36",
+    "python-dotenv>=1.0",
+    "qrcode>=7.4",
+]
